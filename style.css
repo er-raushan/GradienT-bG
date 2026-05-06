@@ -25,12 +25,13 @@
      
 }
 #CopyCode{
-    margin-top: 20px;
+    margin-top: 10px;
     text-align: center;
     border-left: 4px solid white;
     border-radius: 3px;
     padding-left: 1px;
     background-color: rgba(227, 233, 235,0.3) ;
+    padding:8px;
 }
 section{
     display: flex;
